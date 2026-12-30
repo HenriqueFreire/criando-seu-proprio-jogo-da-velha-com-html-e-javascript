@@ -5,7 +5,7 @@
     <title>Jogo da Velha</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="css/estilo.css">
 </head>
 
 <body>
@@ -14,21 +14,21 @@
 
         <div class="tabuleiro" role="grid" aria-label="Tabuleiro do Jogo da Velha">
             <div class="linha">
-                <button type="button" id="1" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 1"></button>
-                <button type="button" id="2" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 2"></button>
-                <button type="button" id="3" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 3"></button>
+                <button type="button" id="1" class="quadrado" aria-label="Quadrado 1"></button>
+                <button type="button" id="2" class="quadrado" aria-label="Quadrado 2"></button>
+                <button type="button" id="3" class="quadrado" aria-label="Quadrado 3"></button>
             </div>
 
             <div class="linha">
-                <button type="button" id="4" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 4"></button>
-                <button type="button" id="5" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 5"></button>
-                <button type="button" id="6" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 6"></button>
+                <button type="button" id="4" class="quadrado" aria-label="Quadrado 4"></button>
+                <button type="button" id="5" class="quadrado" aria-label="Quadrado 5"></button>
+                <button type="button" id="6" class="quadrado" aria-label="Quadrado 6"></button>
             </div>
 
             <div class="linha">
-                <button type="button" id="7" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 7"></button>
-                <button type="button" id="8" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 8"></button>
-                <button type="button" id="9" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 9"></button>
+                <button type="button" id="7" class="quadrado" aria-label="Quadrado 7"></button>
+                <button type="button" id="8" class="quadrado" aria-label="Quadrado 8"></button>
+                <button type="button" id="9" class="quadrado" aria-label="Quadrado 9"></button>
             </div>
         </div>
 
@@ -45,13 +45,13 @@
         </div>
 
         <div>
-            <button type="button" class="btn-reiniciar" onclick="reiniciar()">
+            <button type="button" id="btn-reiniciar" class="btn-reiniciar">
                 Reiniciar
             </button>
         </div>
     </main>
 
-    <script src="velha.js"></script>
+    <script src="js/velha.js"></script>
 </body>
 
 </html>

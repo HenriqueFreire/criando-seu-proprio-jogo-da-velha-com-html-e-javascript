@@ -3,6 +3,7 @@ let vencedor = null;
 
 const jogadorSelecionado = document.getElementById('jogador-selecionado');
 const vencedorSelecionado = document.getElementById('vencedor-selecionado');
+const btnReiniciar = document.getElementById('btn-reiniciar');
 const quadrados = Array.from(document.getElementsByClassName('quadrado'));
 
 const COMBINACOES_VITORIA = [
@@ -92,3 +93,11 @@ function reiniciar() {
 
     mudarJogador('X');
 }
+
+quadrados.forEach((quadrado) => {
+    quadrado.addEventListener('click', () => {
+        escolherQuadrado(quadrado.id);
+    });
+});
+
+btnReiniciar.addEventListener('click', reiniciar);
