@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    color: #1f2933;
+    text-align: center;
+}
+
+.container {
+    padding: 24px 32px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    margin: 0 0 20px;
+    font-size: 2rem;
+}
+
+.tabuleiro {
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+.linha {
+    display: flex;
+}
+
+.quadrado {
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+    border: 2px solid #cbd2d9;
+    border-radius: 8px;
+    background: #e4e7eb;
+    color: #1f2933;
+    font-size: 56px;
+    font-weight: bold;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.quadrado:hover:not(:disabled) {
+    background: #d9e2ec;
+}
+
+.quadrado:active:not(:disabled) {
+    transform: scale(0.97);
+}
+
+.quadrado.vencedor {
+    background: #00c853;
+    border-color: #009624;
+    color: #ffffff;
+}
+
+.status {
+    margin: 12px 0 20px;
+    font-size: 1.25rem;
+}
+
+.jogador,
+.vencedor {
+    margin-top: 8px;
+}
+
+#jogador-selecionado,
+#vencedor-selecionado {
+    font-weight: bold;
+    margin-left: 6px;
+}
+
+.btn-reiniciar {
+    width: 140px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    background: #1f2933;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.btn-reiniciar:hover {
+    background: #3e4c59;
+}
+
+@media (max-width: 420px) {
+    .container {
+        padding: 16px;
+    }
+
+    .quadrado {
+        width: 82px;
+        height: 82px;
+        font-size: 46px;
+    }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <title>Jogo da Velha</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Jogo da Velha</h1>
+
+        <div class="tabuleiro" role="grid" aria-label="Tabuleiro do Jogo da Velha">
+            <div class="linha">
+                <button type="button" id="1" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 1"></button>
+                <button type="button" id="2" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 2"></button>
+                <button type="button" id="3" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 3"></button>
+            </div>
+
+            <div class="linha">
+                <button type="button" id="4" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 4"></button>
+                <button type="button" id="5" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 5"></button>
+                <button type="button" id="6" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 6"></button>
+            </div>
+
+            <div class="linha">
+                <button type="button" id="7" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 7"></button>
+                <button type="button" id="8" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 8"></button>
+                <button type="button" id="9" class="quadrado" onclick="escolherQuadrado(this.id)" aria-label="Quadrado 9"></button>
+            </div>
+        </div>
+
+        <div class="status">
+            <div class="jogador">
+                <span>Jogador:</span>
+                <span id="jogador-selecionado"></span>
+            </div>
+
+            <div class="vencedor">
+                <span>Vencedor:</span>
+                <span id="vencedor-selecionado"></span>
+            </div>
+        </div>
+
+        <div>
+            <button type="button" class="btn-reiniciar" onclick="reiniciar()">
+                Reiniciar
+            </button>
+        </div>
+    </main>
+
+    <script src="velha.js"></script>
+</body>
+
+</html>
